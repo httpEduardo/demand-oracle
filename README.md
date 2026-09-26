@@ -1,11 +1,13 @@
-# DemandOracle
+# Poisson Demand Simulator
 
-DemandOracle simulates demand with a Poisson Monte Carlo model to surface expected load and percentiles.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+
+Poisson Demand Simulator simulates demand with a Poisson Monte Carlo model to surface expected load and percentiles.
 
 ## Quick start
 
 ```bash
-python -m app.server --port 5173
+python -m poisson_demand_simulator.server --port 5173
 ```
 
 Open http://localhost:5173
